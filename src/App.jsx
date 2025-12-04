@@ -67,7 +67,6 @@ function App() {
         <Route path="/village" element={<Village />} />
       </Routes>
 
-
     <Footer/>
     <Bottom />
     </>
